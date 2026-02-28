@@ -1,0 +1,231 @@
+{
+  "heading": "G6_Conversion in tenses(MCQs)",
+  "topics": [
+    {
+      "heading": "Conversion in tenses",
+      "questions": [
+  
+  {
+    "questionNo": 1,
+    "question": ["What is the present continuous form of \"The dog barks\"?"],
+    "options": [
+      { "text": "The dog is barking" },
+      { "text": "The dog was barking" },
+      { "text": "The dog has barked" },
+      { "text": "The dog will bark" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": ["Change the sentence from simple future to future continuous:<br> She will help her friend tomorrow."],
+    "options": [
+      { "text": "She will have been helping her friend tomorrow." },
+      { "text": "She will be helping her friend tomorrow." },
+      { "text": "She had been helping her friend tomorrow." },
+      { "text": "She was helping her friend tomorrow." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": ["Change the sentence from simple present to present perfect continuous:<br> They play soccer after school."],
+    "options": [
+      { "text": "They have been playing soccer after school." },
+      { "text": "They had been playing soccer after school." },
+      { "text": "They are playing soccer after school." },
+      { "text": "They were playing soccer after school." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": ["Which is the past perfect form of \"She sings\"?"],
+    "options": [
+      { "text": "She has sung" },
+      { "text": "She was singing" },
+      { "text": "She had sung" },
+      { "text": "She will sing" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": ["What is the present perfect continuous form of \"I draw\"?"],
+    "options": [
+      { "text": "I have been drawing" },
+      { "text": "I am drawing" },
+      { "text": "I had drawn" },
+      { "text": "I will draw" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": ["\"He will be swimming\" is in the future continuous tense."],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": ["Change the sentence from simple past to past perfect continuous:<br> The children played outside for hours."],
+    "options": [
+      { "text": "The children will have been playing outside for hours." },
+      { "text": "The children have been playing outside for hours." },
+      { "text": "The children were playing outside for hours." },
+      { "text": "The children had been playing outside for hours." }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 8,
+    "question": [" Which is the future perfect form of \"They will eat\"?"],
+    "options": [
+      { "text": "They will have eaten" },
+      { "text": "They will be eating" },
+      { "text": "They have eaten" },
+      { "text": "They are eating" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": ["What is the present perfect form of \"We go\"?"],
+    "options": [
+      { "text": "We are gone" },
+      { "text": "We have gone" },
+      { "text": "We were going" },
+      { "text": "We will go" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": ["Which is the future perfect continuous form of \"It will rain\"?"],
+    "options": [
+      { "text": "It will have been raining" },
+      { "text": "It will be raining" },
+      { "text": "It has rained" },
+      { "text": "It is raining" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": ["What is the past perfect form of \"They speak\"?"],
+    "options": [
+      { "text": "They had spoken" },
+      { "text": "They were speaking" },
+      { "text": "They have spoken" },
+      { "text": "They will speak" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": ["Which is the future perfect continuous form of \"I will study\"?"],
+    "options": [
+      { "text": "I am studying" },
+      { "text": "I will be studying" },
+      { "text": "I have studied" },
+      { "text": "I will have been studying" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 13,
+    "question": ["Change the sentence from simple future to future continuous: <br>She will read a book this evening."],
+    "options": [
+      { "text": "She will have read a book this evening." },
+      { "text": "She will be reading a book this evening." },
+      { "text": "She is reading a book this evening." },
+      { "text": "She has been reading a book this evening." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": ["What is the past continuous form of \"He jumps\"?"],
+    "options": [
+      { "text": "He was jumping" },
+      { "text": "He is jumping" },
+      { "text": "He has jumped" },
+      { "text": "He will jump" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 15,
+    "question": ["Which is the future perfect form of \"We will learn\"?"],
+    "options": [
+      { "text": "We have learned" },
+      { "text": "We will be learning" },
+      { "text": "We will have learned" },
+      { "text": "We are learning" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 16,
+    "question": ["Which is the future continuous form of \"They will dance\"?"],
+    "options": [
+      { "text": "They will be dancing" },
+      { "text": "They are dancing" },
+      { "text": "They have danced" },
+      { "text": "They were dancing" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 17,
+    "question": ["Change the sentence from simple present to present continuous:<br> John practices the piano."],
+    "options": [
+      { "text": "John was practising the piano." },
+      { "text": "John has practised the piano." },
+      { "text": "John is practising the piano." },
+      { "text": "John will be practising the piano." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 18,
+    "question": ["Which is the present perfect continuous form of \"She works\"?"],
+    "options": [
+      { "text": "She has been working" },
+      { "text": "She is working" },
+      { "text": "She had worked" },
+      { "text": "She will work" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": ["What does the phrasal verb “dive into” mean in the sentence below?<br>She dived into her new project and finished most of it in one day."],
+    "options": [
+      { "text": "She avoided doing the project" },
+      { "text": "She started the project with great energy" },
+      { "text": "She forgot about the project" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 20,
+    "question": ["What does “dress up” mean in the sentence below?<br>The children dressed up as superheroes for the school function."],
+    "options": [
+      { "text": "They wore costumes" },
+      { "text": "They wore their regular clothes" },
+      { "text": "They took off their clothes" }
+    ],
+    "answer": 0
+  }
+]
+
+
+
+
+    }
+  ]
+}
